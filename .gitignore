@@ -12,3 +12,5 @@
 *.bbl
 *.run.xml
 *.DS_Store
+build/
+notes/

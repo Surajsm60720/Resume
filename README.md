@@ -49,12 +49,14 @@ To compile this LaTeX template, you'll need:
 git clone https://github.com/Surajsm60720/Resume.git
 ```
 
-2. Edit the `cv.tex` file with your personal information, education, skills, projects and certifications.
+2. Edit the source in `src/`. `src/cv.tex` is the general resume. `src/cv-fullstack.tex`, `src/cv-fde.tex`, and `src/cv-ai.tex` are the tailored versions.
 
-3. Use a tool like latexmk to compile and create a PDF file of the resume
+3. Compile from `src/` and copy the PDF to the repository root:
 
-```bash 
-latexmk -pdf cv.tex
+```bash
+cd src
+latexmk -pdf -output-directory=../build cv.tex
+cp ../build/cv.pdf ../Suraj_Menon_Resume.pdf
 ```
 
 ## Customization

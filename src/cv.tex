@@ -1,0 +1,212 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage{url}
+\usepackage{parskip}
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[top=0.3in, bottom=0.3in, left=0.5in, right=0.5in]{geometry}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\usepackage{supertabular}
+\newlength{\fullcollw}
+\setlength{\fullcollw}{0.47\textwidth}
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage{multirow}
+\titleformat{\section}{\large\bfseries}{}{0em}{\MakeUppercase}[\titlerule]
+\titlespacing{\section}{0pt}{4pt}{2pt}
+\usepackage[unicode, draft=false]{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+\usepackage{fontawesome5}
+
+% Line spacing
+\linespread{1.0}
+% Paragraph spacing
+\setlength{\parskip}{0.8pt}
+% Reduce spacing in tabular environments
+\renewcommand{\arraystretch}{1.02}
+% Disable hyphenation to prevent awkward line breaks
+\tolerance=1
+\emergencystretch=\maxdimen
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1}\vspace{0pt}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-1pt}
+}
+
+\newcommand{\expSubheading}[3]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} -- \textit{#2} & #3 \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\newcommand{\entryGap}{\vspace{0.22em}}
+
+\renewcommand{\labelitemii}{$\cdot$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*, itemsep=0.5pt, parsep=0pt, topsep=1pt, partopsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=0.5pt, parsep=0pt, topsep=1pt, partopsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+%----------------------------------------------------------------------------------------
+%	BEGIN RESUME
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+% non-numbered pages
+\pagestyle{empty}
+
+%----------------------------------------------------------------------------------------
+%	TITLE
+%----------------------------------------------------------------------------------------
+
+\begin{center}
+	{\Huge\textbf{Suraj Sreeprakash Menon}} \\[4pt]
+	{surajsm218@gmail.com} $\cdot$ +91 6364103939 $\cdot$ Bengaluru, Karnataka, India \\[2pt]
+	\href{https://github.com/surajsm60720}{github.com/surajsm60720} $\cdot$
+	\href{https://www.linkedin.com/in/surajmenon60720/}{linkedin.com/in/surajmenon60720} $\cdot$
+	\href{https://surajmenon.vercel.app}{surajmenon.vercel.app}
+\end{center}
+
+\vspace{-3pt}
+
+%----------------------------------------------------------------------------------------
+%   EXPERIENCE  (reverse chronological -- best card first)
+%----------------------------------------------------------------------------------------
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \expSubheading
+      {Founding Engineer}{Questili LLP}{Nov 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{On \textbf{Avalon Flow (Kin)}, built the path where a person, not the model, authorizes a GitHub action: signed grants, hardware-backed keys, an append-only audit log, and an executor that runs each granted action once.}
+        \resumeItem{Shipped a staff-training marker that matches its Python reference on \textbf{70,696 answers}, and \textbf{Raven}, a read-only WhatsApp workspace that saves chats and media without sending or editing messages.}
+      \resumeItemListEnd
+
+    \entryGap
+
+    \expSubheading
+      {Forward Deployed Engineer Intern}{Plivo}{Feb 2026 -- Sep 2026}
+      \resumeItemListStart
+        \resumeItem{Shipped an \textbf{n8n} and \textbf{Python} automation that, on ticket creation, loads the customer's recent calls and messages from \textbf{Redshift} and posts an LLM summary on the thread, removing the manual log lookup at the start of triage.}
+        \resumeItem{Debugged production voice and messaging failures across Plivo Voice, SMS, WhatsApp, Verify, Zentrunk SIP trunking, and PHLO, using application logs, \textbf{OpenSearch}, \textbf{Wireshark} packet captures, and Postman replay.}
+        \resumeItem{Instrumented customer traffic in \textbf{Grafana} (calls-per-second and concurrency) so capacity and rate-limit problems showed up before they became outages.}
+        \resumeItem{Resolved \textbf{200+ tickets/month} from enterprise customers in APAC, EMEA, and the US, working with Engineering, DevOps, and Product on platform bugs, feature requests, and outages.}
+      \resumeItemListEnd
+
+    \entryGap
+
+    \expSubheading
+      {Full Stack Developer Intern}{Jabsz Gaming Studios}{Oct 2025 -- Feb 2026}
+      \resumeItemListStart
+        \resumeItem{Led a full UI/UX redesign of the company website, replacing cross-page inconsistencies with one visual system.}
+        \resumeItem{Migrated the production frontend from \textbf{React} to \textbf{Next.js (App Router)}, integrating legacy JavaScript and global CSS through the Next.js build.}
+        \resumeItem{Migrated the production database from \textbf{Firebase} to \textbf{Supabase}, porting the data into a PostgreSQL schema and rewriting client data access against the new SDK.}
+        \resumeItem{Converted images to WebP and switched them to \texttt{next/image}, raising Lighthouse scores from \textbf{$\sim$50 to $\sim$90}.}
+      \resumeItemListEnd
+
+    \entryGap
+
+    \expSubheading
+      {Full Stack Developer Intern}{BharatCrest Pvt. Ltd.}{Jun 2025 -- Aug 2025}
+      \resumeItemListStart
+        \resumeItem{Built \textbf{HRMatcher} to screen candidates with skill filters and \textbf{Gemini} similarity ranking, processing \textbf{100+ resumes in under 5 minutes}.}
+        \resumeItem{Built a restaurant management system in \textbf{React} and \textbf{FastAPI} with live order tracking, billing, and low-stock inventory alerts.}
+        \resumeItem{Added route-level code splitting and lazy-loaded images, cutting client load times \textbf{20--30\%} in Lighthouse audits.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%----------------------------------------------------------------------------------------
+%   PROJECTS
+%----------------------------------------------------------------------------------------
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+\expSubheading
+{\href{https://github.com/Surajsm60720/Tether}{Tether}}{Swift, SwiftUI, Network.framework, CryptoKit}{2026}
+\resumeItemListStart
+\resumeItem{Mac host and iPhone client for browsing shared folders, sending files, running a scoped terminal, and driving allowlisted coding agents (Claude Code, Cursor, Codex) as a live PTY, with no account and no cloud.}
+\resumeItem{Pairs via QR code, stores the device key in the Keychain, and encrypts every session with ChaChaPoly over \textbf{Network.framework}, with no third-party networking or crypto libraries. Public release notes through \textbf{v3.3}; current build \textbf{v3.4}.}
+\resumeItemListEnd
+
+\entryGap
+
+\expSubheading
+{\href{https://github.com/NammaLakes}{NammaLakes}}{FastAPI, RabbitMQ, Docker, React}{2025}
+\resumeItemListStart
+\resumeItem{Raspberry Pi nodes send sensor readings through \textbf{RabbitMQ} to a \textbf{FastAPI} service that stores them in \textbf{SQLite} and alerts when temperature, pH, or dissolved oxygen crosses a threshold or deviates from recent readings. A React dashboard shows the live series.}
+\resumeItem{Ran \textbf{3 sensors at a 5-second interval} and recorded \textbf{17,000+ points/day}.}
+\resumeItemListEnd
+
+\entryGap
+
+\expSubheading
+{\href{https://github.com/Surajsm60720/nano-prune-canvas}{NanoPrune Canvas}}{PyTorch, ONNX, FastAPI, Next.js}{2026}
+\resumeItemListStart
+\resumeItem{Browser tool that parses \textbf{PyTorch} and \textbf{ONNX} models into an interactive graph and simulates magnitude pruning and post-training quantization from FP32 to INT4, with live per-layer sparsity.}
+\resumeItem{Estimates flash and SRAM fit, inference time, and energy per inference across \textbf{26 embedded targets}. Parser, pruner, and quantizer are covered by \textbf{18 tests}.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------------------------------------------------------------------------------------
+%   PUBLICATION
+%----------------------------------------------------------------------------------------
+
+\section{Publications}
+\resumeSubHeadingListStart
+\resumeItem{Yogesh B S, V. Magadum, S. Menon, Y. Sudharshan Srinivas Reddy, and S. Banerjee, ``AI Based Test Case Generation,'' \textit{International Journal of Latest Technology in Engineering, Management and Applied Science}, vol. 15, no. 11, pp. 465--475, November 2026. \href{https://doi.org/10.51583/IJLTEMAS.2026.151100034}{[DOI]} \href{https://github.com/Aegis-QA}{[Code]}}
+\resumeItem{R. Jayaram, V. Magadum, S. Menon, S. Banerjee, and Y. Sudharshan Srinivas Reddy, ``IoT-Based Real-Time Distributed Lakes Monitoring System,'' \textit{International Journal of Latest Technology in Engineering, Management and Applied Science}, 2025. \href{https://doi.org/10.51583/IJLTEMAS.2025.1409000060}{[DOI]} \href{https://github.com/NammaLakes}{[Code]}}
+\resumeSubHeadingListEnd
+
+%----------------------------------------------------------------------------------------
+%   SKILLS
+%----------------------------------------------------------------------------------------
+
+\section{Skills}
+
+\textbf{Languages:} Python, TypeScript/JavaScript, SQL, Swift
+
+\textbf{Frontend:} React, Next.js, SwiftUI, Recharts
+
+\textbf{Backend:} FastAPI, Node.js, REST APIs, RabbitMQ, n8n, SIP/Voice APIs
+
+\textbf{Data:} PostgreSQL, SQLite, Amazon Redshift, OpenSearch, Supabase, Firebase
+
+\textbf{AI:} Gemini API, PyTorch, ONNX
+
+\textbf{Tools:} Git, Docker, Grafana, Wireshark, Postman
+
+%----------------------------------------------------------------------------------------
+%   EDUCATION
+%----------------------------------------------------------------------------------------
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Dayananda Sagar College of Engineering}{Bengaluru, KA}
+      {B.E. in Information Science \& Engineering (VTU); CGPA 8.9}{2022 -- 2026}
+  \resumeSubHeadingListEnd
+
+\end{document}
